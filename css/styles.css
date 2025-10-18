@@ -1,0 +1,21 @@
+.app{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+
+}
+
+.card{
+
+    transition: 0.6s;
+    box-shadow: 2px 2px 5px #000;
+
+}
+
+.card:hover{
+
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 10px 10px 15px #000;
+}
+
